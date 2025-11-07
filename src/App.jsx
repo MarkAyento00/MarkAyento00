@@ -14,7 +14,7 @@ export default function App() {
     <div className="app">
       <header className={`site-header ${navOpen ? 'open' : ''}`}>
         <div className="container" style={{ position: 'relative' }}>
-          <a href="#home" className="brand">Your Name</a>
+          <a href="#home" className="brand">Mark</a>
 
           {/* Hamburger for small screens */}
           <button
@@ -45,7 +45,7 @@ export default function App() {
       </main>
 
       <footer className="site-footer">
-        <div className="container">© {new Date().getFullYear()} Your Name — Built with React + Vite</div>
+        <div className="container">© {new Date().getFullYear()} Mark Ayento — Built with React + Vite</div>
       </footer>
     </div>
   )
