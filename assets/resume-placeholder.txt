@@ -1,0 +1,3 @@
+This is a placeholder for your resume (replace with resume.pdf).
+
+Put a real PDF at /assets/resume.pdf and update the link in `src/App.jsx` if you want it downloadable.
